@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transform Racer</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/overlay.css">
+<link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+
+<div id="gameContainer">
+  <canvas id="game" width="400" height="700"></canvas>
+
+  <div id="vignette"></div>
+  <div id="nitroEffect"></div>
+
+  <div id="hud">
+    <div id="scoreHud">
+      <span>Score: 0</span>
+      <div id="distanceHud">0m</div>
+      <div id="livesHud"></div>
+    </div>
+    <span id="vehicleHud">BIKE</span>
+  </div>
+
+  <div id="comboDisplay"></div>
+  <div id="activePowerups"></div>
+  <div id="nitroCooldown"></div>
+
+  <div id="energyLabel">ENERGY</div>
+  <div id="energyBarContainer"><div id="energyFill"></div></div>
+
+  <button id="soundToggle">&#x1f50a;</button>
+  <button id="pauseBtn" class="hidden">&#x23f8;</button>
+
+  <div id="transformPreview">
+    <div class="preview-name">CAR</div>
+    <div class="preview-special">Shield (1 hit)</div>
+  </div>
+
+  <div id="pauseOverlay" class="hidden">
+    <h2>PAUSED</h2>
+    <button id="resumeBtn">RESUME</button>
+  </div>
+
+  <div id="overlay">
+    <h1>TRANSFORM RACER</h1>
+    <div class="subtitle">Power-Based Multi-Vehicle Racer</div>
+    <div id="vehicleCarousel"></div>
+    <p>
+      Collect energy to transform!<br>
+      <b style="color:#ff6ec7">Bike</b> &rarr;
+      <b style="color:#00e5ff">Car</b> &rarr;
+      <b style="color:#ff8800">Sports Car</b> &rarr;
+      <b style="color:#00ff88">Truck</b><br><br>
+      &larr; &rarr; or A/D: Move &bull; Space/Up: Transform<br>
+      Shift/Down: Nitro &bull; Touch: Swipe/Tap
+    </p>
+    <div class="score-display hidden" id="finalScore"></div>
+    <div id="statsBreakdown"></div>
+    <button id="startBtn">PLAY</button>
+  </div>
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/vehicles.js"></script>
+<script src="js/powerups.js"></script>
+<script src="js/input.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
